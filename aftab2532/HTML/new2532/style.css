@@ -1,0 +1,28 @@
+<!DOCTYPE style>
+<style lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Div Paragraph Example</title>
+
+  <style>
+   
+    .my-box p {
+      color: red;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <div class="my-box1">
+    <h2>This is a heading inside div</h2>
+    <p>This paragraph will have a red color.</p>
+  </div>
+  <div class="my-box2">
+    <h2>This is a heading inside div</h2>
+    <p>This paragraph will have a red color.</p>
+  </div>
+
+  <p>This paragraph is outside the div (default color).</p>
+</body>
+</html>

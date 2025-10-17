@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rounded Image Example</title>
+
+  <style>
+    .rounded-image {
+      width: 150px;
+      height: 150px;
+      overflow: hidden;   /* Clip the image within the container */
+      border-radius: 50%; /* Create a circular shape */
+      margin-left: 10px;
+    }
+
+    .rounded-image img {
+      width: 100%;   /* Fill container */
+      height: auto;  /* Keep ratio */
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to CS 311 - Web Programming</h1>
+
+  <div class="rounded-image">
+    <img src="img.jpg" alt="Round Image">
+  </div>
+</body>
+</html>
